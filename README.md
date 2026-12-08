@@ -1,3 +1,3 @@
 # WooriCardFDSGateway
 
-우리카드 AI 콜봇 백엔드 서비스
+우리카드 FDS/AICC FDS 연동 게이트웨이 서버 인터페이스
